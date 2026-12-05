@@ -88,6 +88,6 @@ I enjoy working with AI models, designing databases, and solving complex logic p
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=VanDinh2912&theme=dark&hide_border=false" alt="GitHub Streak" />
   <br/><br/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=VanDinh2912&show_icons=true&theme=dark&height=160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VanDinh2912&layout=compact&theme=dark&height=160" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VanDinh2912&theme=github_dark" alt="GitHub stats" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VanDinh2912&theme=github_dark" alt="Top Languages" height="180"/>
 </div>
